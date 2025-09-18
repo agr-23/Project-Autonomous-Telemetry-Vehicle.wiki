@@ -1,5 +1,3 @@
-# Project Wiki
-
 ## Table of Contents
 - [Project Overview](Project-Overview)
 - [Protocol Specification](Protocol-Specification)
